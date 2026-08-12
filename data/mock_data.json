@@ -1,0 +1,81 @@
+{
+  "employees": {
+    "EMP001": {
+      "name": "Asha Rao",
+      "designation": "Software Engineer",
+      "declared_investments": {
+        "section_80c": {
+          "declared_amount": 90000,
+          "limit": 150000,
+          "proof_submitted": false
+        },
+        "hra_exemption_claimed": true,
+        "lta_claimed": false
+      },
+      "payroll_history": {
+        "2026-06": {
+          "basic_salary": 60000,
+          "hra": 24000,
+          "lta": 0,
+          "special_allowance": 15000,
+          "gross_pay": 99000,
+          "provident_fund": 7200,
+          "professional_tax": 200,
+          "income_tax_tds": 8500,
+          "reimbursements": 0,
+          "net_pay": 83100,
+          "ytd_gross": 594000,
+          "ytd_tds": 51000,
+          "ytd_pf": 43200
+        },
+        "2026-07": {
+          "basic_salary": 60000,
+          "hra": 24000,
+          "lta": 0,
+          "special_allowance": 15000,
+          "gross_pay": 99000,
+          "provident_fund": 7200,
+          "professional_tax": 200,
+          "income_tax_tds": 9800,
+          "reimbursements": 0,
+          "net_pay": 81800,
+          "ytd_gross": 693000,
+          "ytd_tds": 60800,
+          "ytd_pf": 50400,
+          "note": "TDS increased this month due to quarterly TDS true-up recalculation."
+        }
+      }
+    },
+    "EMP002": {
+      "name": "Vikram Shah",
+      "designation": "Product Analyst",
+      "declared_investments": {
+        "section_80c": {
+          "declared_amount": 150000,
+          "limit": 150000,
+          "proof_submitted": true
+        },
+        "hra_exemption_claimed": true,
+        "lta_claimed": true
+      },
+      "payroll_history": {
+        "2026-07": {
+          "basic_salary": 45000,
+          "hra": 18000,
+          "lta": 5000,
+          "special_allowance": 10000,
+          "gross_pay": 78000,
+          "provident_fund": 5400,
+          "professional_tax": 200,
+          "income_tax_tds": 4200,
+          "reimbursements": 3000,
+          "net_pay": 71200,
+          "ytd_gross": 546000,
+          "ytd_tds": 29400,
+          "ytd_pf": 37800
+        }
+      }
+    }
+  },
+  "sessions": {}
+}
